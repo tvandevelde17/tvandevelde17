@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy Tomás 👋
 
-<!--
-**tvandevelde17/tvandevelde17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio Ingeniería en Informática en la UBA. Me gusta meterme de lleno en proyectos como forma de aprender: agarro un problema real, elijo el stack que tenga sentido para resolverlo, y voy ajustando sobre la marcha.
 
-Here are some ideas to get you started:
+## Proyectos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Estancias del Sol](https://github.com/tvandevelde17/gestion-hoteles)**
+Sistema de reservas y check-in para hoteles.
+`Python` · `SQL` · `JavaScript` · `Docker`
+
+**[Battle City](https://github.com/tvandevelde17/Battle-City)**
+Juego de tanques 2D.
+`Java` · `JavaFX`
+
+## Stack
+
+**Lenguajes:** `Java` `JavaScript` `Python` `Go` `C` `C++` `PHP`
+**Desarrollo:** `React`
+**Bases de datos:** `SQL` `Cypher`
+
+## Actualmente
+
+Cursando la carrera y combinando proyectos académicos con desarrollos propios para profundizar en las tecnologías que uso.
